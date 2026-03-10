@@ -21,7 +21,7 @@
 
 > > **Instalación de Visual Studio Code**
 
-> > ![InstVisualCode.PNG](https://github.com/Andy2335/TutorialDisLog/blob/CompletandoReadme/doc/Anexos/Instalaci%C3%B3n%20Herramienta/InstVisualCode.PNG)
+> > ![InstVisualCode.PNG](https://github.com/Andy2335/TutorialDisLog/blob/main/doc/Anexos/Instalaci%C3%B3n%20Herramienta/InstVisualCode.PNG)
 
 > > **Instalación de Lushay Code**
 
