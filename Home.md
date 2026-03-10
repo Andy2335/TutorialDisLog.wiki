@@ -51,7 +51,7 @@
 
 > > ![Variables de entorno.PNG](https://github.com/Andy2335/TutorialDisLog/blob/main/doc/Anexos/Instalaci%C3%B3n%20Herramienta/Variables%20de%20entorno.PNG)
 
-## A Continuación: [3. Entorno de desarrollo                   (Toolchain FPGA Tanq Nano 9k)](https://github.com/Andy2335/TutorialDisLog/wiki/2.-Entorno-de-desarrollo-(Toolchain-FPGA-Tanq-Nano-9k))
+## A Continuación:[3. Entorno de desarrollo](https://github.com/Andy2335/TutorialDisLog/wiki/3.-Entorno-de-desarrollo-(Toolchain-FPGA-Tanq-Nano-9k)) 
 >> En la siguiente sección se expondra el funcionamiento del entorno de desarrollo para generar proyectos para la herramienta FPGA Tanq Nano 9k utilizando las herramientas instaladas anteriormente.
 
 
