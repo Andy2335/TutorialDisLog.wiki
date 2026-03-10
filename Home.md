@@ -18,31 +18,40 @@
 
 ### 2. Instalación de herramientas
 > En esta sección se instalan las herramientas de código abierto para implementar proyectos en la FPGA.
+
 > > **Instalación de Visual Studio Code**
+
 > > ![InstVisualCode.PNG](https://github.com/Andy2335/TutorialDisLog/blob/CompletandoReadme/doc/Anexos/Instalaci%C3%B3n%20Herramienta/InstVisualCode.PNG)
 
 > > **Instalación de Lushay Code**
+
 > > ![InstLushay code.PNG](https://github.com/Andy2335/TutorialDisLog/blob/main/doc/Anexos/Instalaci%C3%B3n%20Herramienta/InstLushay%20code.PNG)
 
 > > **Instalación de la extensión Verilog-HDL/SystemVerilog**
+
 > > ![InstVerilog.PNG](https://github.com/Andy2335/TutorialDisLog/blob/main/doc/Anexos/Instalaci%C3%B3n%20Herramienta/InstVerilog.PNG)
 
 > > **Instalación de OSS-Cad-Suite de YosysHQ**
+
 > > ![InstOSSSUIT.PNG](https://github.com/Andy2335/TutorialDisLog/blob/main/doc/Anexos/Instalaci%C3%B3n%20Herramienta/InstOSSSUIT.PNG)
 
 > > **Configuración de la extensión Lushay Code**
+
 > > ![RutaOSSCADSUITE.PNG](https://github.com/Andy2335/TutorialDisLog/blob/main/doc/Anexos/Instalaci%C3%B3n%20Herramienta/RutaOSSCADSUITE.PNG)
 
 > > **Instalación de Zadig**
+
 > > ![InstZadiac.PNG](https://github.com/Andy2335/TutorialDisLog/blob/main/doc/Anexos/Instalaci%C3%B3n%20Herramienta/InstZadiac.PNG)
 
 > > **Instalación de GNU-Make**
+
 > > ![InstGNUWIN32.PNG](https://github.com/Andy2335/TutorialDisLog/blob/main/doc/Anexos/Instalaci%C3%B3n%20Herramienta/InstGNUWIN32.PNG)
 
 > > **Agregar Make al Path**
+
 > > ![Variables de entorno.PNG](https://github.com/Andy2335/TutorialDisLog/blob/main/doc/Anexos/Instalaci%C3%B3n%20Herramienta/Variables%20de%20entorno.PNG)
 
-## Continuación: [3. Entorno de desarrollo                   (Toolchain FPGA Tanq Nano 9k)](https://github.com/Andy2335/TutorialDisLog/wiki/2.-Entorno-de-desarrollo-(Toolchain-FPGA-Tanq-Nano-9k))
+## A Continuación: [3. Entorno de desarrollo                   (Toolchain FPGA Tanq Nano 9k)](https://github.com/Andy2335/TutorialDisLog/wiki/2.-Entorno-de-desarrollo-(Toolchain-FPGA-Tanq-Nano-9k))
 >> En la siguiente sección se expondra el funcionamiento del entorno de desarrollo para generar proyectos para la herramienta FPGA Tanq Nano 9k utilizando las herramientas instaladas anteriormente.
 
 
