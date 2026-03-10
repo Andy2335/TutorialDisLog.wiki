@@ -11,7 +11,7 @@
 
 > [4. Uso plantilla para proyectos            (Git & Github)](https://github.com/Andy2335/TutorialDisLog/wiki/4.-Uso-plantilla-para-proyectos-(Git-&-Github))
 
-> [5. Ejemplo Display 7 Segmentos             (Circuito, Código, Simulación, Resultados)](https://github.com/Andy2335/TutorialDisLog/wiki/5.-Ejemplo-Display-7-Segmentos) 
+> [5. Ejemplo Display 7 Segmentos             (Circuito, Código, Simulación, Resultados)]f(https://github.com/Andy2335/TutorialDisLog/wiki/5.-Ejemplo-Display-7-Segmentos) 
 
 
 ## Desarrollo
