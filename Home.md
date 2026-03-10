@@ -5,13 +5,15 @@
 ## Indice
 >[1. Inicio del Tutorial                     (Explicación)](https://github.com/Andy2335/TutorialDisLog/wiki)
 
->[2. Instalación de herramientas             (VSCode, LushayCode, Verilog, OSS-CAD-Suite)](https://github.com/Andy2335/TutorialDisLog/wiki#1-instalaci%C3%B3n-de-herramientas)
+>[2. Inicio del Tutorial                     (Explicación)](https://github.com/Andy2335/TutorialDisLog/wiki)
 
->> [3. Entorno de desarrollo                   (Toolchain FPGA Tanq Nano 9k)](https://github.com/Andy2335/TutorialDisLog/wiki/2.-Entorno-de-desarrollo-(Toolchain-FPGA-Tanq-Nano-9k))
+>[3. Instalación de herramientas             (VSCode, LushayCode, Verilog, OSS-CAD-Suite)](https://github.com/Andy2335/TutorialDisLog/wiki#1-instalaci%C3%B3n-de-herramientas)
 
-4. Uso plantilla para proyectos            (Git & Github)
+>> [4. Entorno de desarrollo                   (Toolchain FPGA Tanq Nano 9k)](https://github.com/Andy2335/TutorialDisLog/wiki/2.-Entorno-de-desarrollo-(Toolchain-FPGA-Tanq-Nano-9k))
 
-5. Ejemplo Display 7 Segmentos             (Circuito, Código, Simulación, Resultados)
+5. Uso plantilla para proyectos            (Git & Github)
+
+6. Ejemplo Display 7 Segmentos             (Circuito, Código, Simulación, Resultados)
 
 
 ## Desarrollo
