@@ -19,6 +19,23 @@
 > > **Instalación de Visual Studio Code**
 > > ![InstVisualCode.PNG](https://github.com/Andy2335/TutorialDisLog/blob/CompletandoReadme/doc/Anexos/Instalaci%C3%B3n%20Herramienta/InstVisualCode.PNG)
 
+> > **Instalación de la extensión Verilog-HDL/SystemVerilog**
+> > ![text]()
+
+> > **Instalación de OSS-Cad-Suite de YosysHQ**
+> > ![InstOSSSUIT.PNG](doc/Anexos/Instalación Herramienta/InstOSSSUIT.PNG)
+
+> > **Configuración de la extensión Lushay Code**
+> > ![]()
+
+> > **Instalación de Zadig**
+> > ![]()
+
+> > **Instalación de GNU-Make**
+> > ![]()
+
+> > **Agregar Make al Path**
+> > ![]()
 
 
 ### 2. Entorno de desarrollo
