@@ -3,7 +3,7 @@
 > En este tutorial se explican los primeros pasos para utilizar la **herramienta FPGA Tanq Nano 9k**. Iniciando desde el setup, pasando por ejemplo tipo "Hello world" llamado **"BlinkyLed"**, además de dos ejemplos más complejos **"LCD_SPI"** y **"Seven_Seg"** y finaliza con la explicación de plantillas y sus partes para generar proyectos propios, utilizando Git y GitHub como control de versiones y repositorio.
 
 ## Indice
-1. Instalación de herramientas             (VSCode, LushayCode, Verilog, OSS-CAD-Suite)
+[1. Instalación de herramientas             (VSCode, LushayCode, Verilog, OSS-CAD-Suite)](https://github.com/Andy2335/TutorialDisLog/wiki#1-instalaci%C3%B3n-de-herramientas)
 
 2. Entorno de desarrollo                   (Toolchain FPGA Tanq Nano 9k)
 
