@@ -40,48 +40,9 @@
 > > **Agregar Make al Path**
 > > ![Variables de entorno.PNG](https://github.com/Andy2335/TutorialDisLog/blob/main/doc/Anexos/Instalaci%C3%B3n%20Herramienta/Variables%20de%20entorno.PNG)
 
+## Continuación: 
+>> En la siguiente sección se expondra el funcionamiento del entorno de desarrollo para generar proyectos para la herramienta FPGA Tanq Nano 9k utilizando las herramientas instaladas anteriormente.
 
-### 2. Entorno de desarrollo
-
-### 3. Uso plantilla para proyectos
-
-### 4. Ejemplo Display 7 Segmentos
-
-### 5. Primer diseño, desde el RTL hasta el bitstream
-
-
-### 3.1 Módulo 1
-#### 1. Encabezado del módulo
-```SystemVerilog
-module mi_modulo(
-    input logic     entrada_i,      
-    output logic    salida_i 
-    );
-```
-#### 2. Parámetros
-- Lista de parámetros
-
-#### 3. Entradas y salidas:
-- `entrada_i`: descripción de la entrada
-- `salida_o`: descripción de la salida
-
-#### 4. Criterios de diseño
-Diagramas, texto explicativo...
-
-#### 5. Testbench
-Descripción y resultados de las pruebas hechas
-
-### Otros modulos
-- agregar informacion siguiendo el ejemplo anterior.
-
-
-## 4. Consumo de recursos
-
-## 5. Problemas encontrados durante el proyecto
-
-## Apendices:
-### Apendice 1:
-texto, imágen, etc
 
 ## Abreviaturas y definiciones
 - **FPGA**: Field Programmable Gate Arrays
