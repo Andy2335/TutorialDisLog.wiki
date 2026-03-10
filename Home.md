@@ -9,9 +9,9 @@
 
 > [3. Entorno de desarrollo                   (Toolchain FPGA Tanq Nano 9k)](https://github.com/Andy2335/TutorialDisLog/wiki/2.-Entorno-de-desarrollo-(Toolchain-FPGA-Tanq-Nano-9k))
 
-5. Uso plantilla para proyectos            (Git & Github)
+> [4. Uso plantilla para proyectos            (Git & Github)](https://github.com/Andy2335/TutorialDisLog/wiki/4.-Uso-plantilla-para-proyectos-(Git-&-Github))
 
-6. Ejemplo Display 7 Segmentos             (Circuito, Código, Simulación, Resultados)
+> [5. Ejemplo Display 7 Segmentos             (Circuito, Código, Simulación, Resultados)](https://github.com/Andy2335/TutorialDisLog/wiki/5.-Ejemplo-Display-7-Segmentos) 
 
 
 ## Desarrollo
