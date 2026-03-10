@@ -9,7 +9,7 @@
 
 >[3. Instalación de herramientas             (VSCode, LushayCode, Verilog, OSS-CAD-Suite)](https://github.com/Andy2335/TutorialDisLog/wiki#1-instalaci%C3%B3n-de-herramientas)
 
->> [4. Entorno de desarrollo                   (Toolchain FPGA Tanq Nano 9k)](https://github.com/Andy2335/TutorialDisLog/wiki/2.-Entorno-de-desarrollo-(Toolchain-FPGA-Tanq-Nano-9k))
+> [4. Entorno de desarrollo                   (Toolchain FPGA Tanq Nano 9k)](https://github.com/Andy2335/TutorialDisLog/wiki/2.-Entorno-de-desarrollo-(Toolchain-FPGA-Tanq-Nano-9k))
 
 5. Uso plantilla para proyectos            (Git & Github)
 
